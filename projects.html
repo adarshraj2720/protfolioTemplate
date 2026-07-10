@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Adarsh Raj</title>
+  <meta name="description" content="Projects by Adarsh Raj — NECC TMS CRM, SG Green HRMS, Aadhyavi.tech, EVVolt, Quiz App and Movie Finder." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      fontFamily: { sans: ['Inter','sans-serif'], display: ['Sora','sans-serif'], mono: ['JetBrains Mono','monospace'] },
+      colors: { accent: '#7c5cff', accent2: '#2dd4bf', accent3: '#ff5c8a' },
+    }}};
+  </script>
+  <link rel="stylesheet" href="assets/custom.css" />
+  <script defer src="assets/main.js"></script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚛️</text></svg>" />
+</head>
+<body id="top" class="font-sans">
+  <div class="bg-gradient"></div>
+  <div class="bg-grid"></div>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <div id="site-header"></div>
+
+  <main class="pt-32">
+    <section class="max-w-6xl mx-auto px-5 sm:px-8 pb-8">
+      <span class="reveal font-mono text-xs tracking-wider block mb-3" style="color:var(--accent-2)">01 — Projects</span>
+      <h1 class="reveal font-display font-extrabold text-4xl sm:text-6xl tracking-tight leading-[1.05] mb-6">
+        Things I've <span class="grad-text">designed &amp; built</span>.
+      </h1>
+      <p class="reveal text-slate-400 max-w-2xl text-lg">From production ERP &amp; HRMS systems to e-commerce platforms and side projects — here's a selection of my work.</p>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-5 sm:px-8 py-14">
+      <div id="projectsGrid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- CTA -->
+    <section class="max-w-6xl mx-auto px-5 sm:px-8 py-20">
+      <div class="reveal rounded-3xl border border-white/10 bg-gradient-to-br from-violet-500/10 to-teal-400/5 p-10 sm:p-14 text-center">
+        <h2 class="font-display font-bold text-3xl sm:text-4xl tracking-tight mb-4">Like what you see?</h2>
+        <p class="text-slate-400 mb-7">Let's talk about how I can help build your next product.</p>
+        <a href="contact.html" class="inline-block px-7 py-3 rounded-full grad-bg text-white font-semibold hover:-translate-y-1 transition">Get in Touch →</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+</body>
+</html>

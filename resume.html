@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adarsh Raj — Resume</title>
+  <style>
+    /* ATS-friendly: single column, no color, standard fonts, real bullet lists, selectable text */
+    *{ margin:0; padding:0; box-sizing:border-box; }
+    html,body{ background:#fff; color:#000; font-family:'Calibri','Arial',sans-serif; font-size:10.7px; line-height:1.42; }
+    a{ color:#000; text-decoration:none; }
+    .page{ width:210mm; min-height:297mm; margin:0 auto; padding:13mm 15mm; }
+
+    /* header */
+    .name{ font-size:24px; font-weight:700; letter-spacing:.5px; text-transform:uppercase; }
+    .title{ font-size:10.6px; font-weight:600; margin-top:2px; }
+    .contact{ margin-top:5px; font-size:10px; }
+    .contact a{ text-decoration:none; }
+    .rule{ border:0; border-top:1.2px solid #000; margin:7px 0 0; }
+
+    /* sections */
+    .section{ margin-top:12px; }
+    .sec-title{ font-size:11.5px; font-weight:700; text-transform:uppercase; letter-spacing:.6px;
+      border-bottom:1px solid #000; padding-bottom:2px; margin-bottom:6px; }
+
+    p{ text-align:justify; }
+    .summary strong, .comp b, li strong, .skills b{ font-weight:700; }
+
+    .job{ margin-bottom:8px; }
+    .job-head{ display:flex; justify-content:space-between; align-items:baseline; gap:10px; }
+    .job-role{ font-size:11px; font-weight:700; }
+    .job-sub{ font-weight:600; }
+    .job-date{ font-size:9.8px; font-weight:600; white-space:nowrap; }
+
+    ul{ list-style:disc; margin:2px 0 0 16px; }
+    li{ margin-bottom:1.5px; text-align:justify; padding-left:1px; }
+
+    .proj{ margin-bottom:6px; }
+    .proj-head{ font-weight:700; font-size:10.6px; }
+    .proj-head .lk{ font-weight:600; font-size:9.6px; }
+
+    .skills div{ margin-bottom:2.5px; }
+
+    .edu-row{ display:flex; justify-content:space-between; align-items:baseline; }
+    .edu-role{ font-weight:700; }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- HEADER -->
+    <div class="name">Adarsh Raj</div>
+    <div class="title">React.js Developer | Frontend Engineering | SPA | Redux | TypeScript | REST APIs</div>
+    <div class="contact">
+      +91-8674837292 &nbsp;|&nbsp;
+      <a href="mailto:adarshraj2720@gmail.com">adarshraj2720@gmail.com</a> &nbsp;|&nbsp;
+      <a href="https://www.linkedin.com/in/adarshraj2720">linkedin.com/in/adarshraj2720</a> &nbsp;|&nbsp;
+      <a href="https://github.com/adarshraj2720/">github.com/adarshraj2720</a>
+    </div>
+    <hr class="rule" />
+
+    <!-- SUMMARY -->
+    <div class="section">
+      <div class="sec-title">Professional Summary</div>
+      <p class="summary">
+        Results-driven React.js Developer with <strong>3.5+ years</strong> of experience building high-performance,
+        scalable single-page applications (SPAs) across logistics, e-commerce, and recruitment domains. Delivered
+        measurable business impact: <strong>+22% subscription conversion rate</strong>, <strong>-35% page load time</strong>,
+        <strong>-40% UI bug reports</strong>, and <strong>1,000+ active users</strong> on production platforms.
+        Proficient in React.js, TypeScript, Redux Toolkit, REST API integration, and Agile/Scrum delivery. Passionate
+        about crafting accessible, responsive UI/UX experiences that drive user engagement and business growth.
+      </p>
+    </div>
+
+    <!-- COMPETENCIES -->
+    <div class="section">
+      <div class="sec-title">Core Competencies</div>
+      <p class="comp">
+        Single-Page Applications (SPA) | React.js &amp; TypeScript | Redux Toolkit &amp; Context API | REST API Integration |
+        Frontend Performance Optimization | Responsive &amp; Mobile-First Design | UI/UX Development | Component Architecture |
+        Cross-Browser Compatibility | Agile / Scrum | WCAG Accessibility | CI/CD Pipelines
+      </p>
+    </div>
+
+    <!-- EXPERIENCE -->
+    <div class="section">
+      <div class="sec-title">Work Experience</div>
+
+      <div class="job">
+        <div class="job-head">
+          <div class="job-role">Senior Executive Developer, <span class="job-sub"><a href="https://sggreen.in">SG Green Logistics Pvt. Ltd.</a></span>, India</div>
+          <div class="job-date">Jul 2024 - Present</div>
+        </div>
+        <ul>
+          <li>Architected the frontend for a large-scale logistics ERP using <strong>React.js and Redux Toolkit</strong>, delivering full UI implementation across multiple core modules.</li>
+          <li>Built the <strong>HRMS module from scratch</strong> covering employee management, attendance tracking, leave management, and payroll processing, reducing HR admin effort significantly.</li>
+          <li>Optimized application performance via component-level code splitting and lazy loading, cutting initial load time by <strong>40%</strong> and improving Core Web Vitals scores.</li>
+          <li>Engineered a reusable, modular React component library ensuring responsive design and <strong>100% cross-device compatibility</strong>.</li>
+          <li>Integrated REST APIs for real-time data flow, collaborating closely with backend engineers for seamless end-to-end functionality.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <div class="job-role">React.js Developer, <span class="job-sub"><a href="https://mayanksoftwares.com/">Mayank Software Solutions</a></span>, India</div>
+          <div class="job-date">Sep 2023 - Jun 2024</div>
+        </div>
+        <ul>
+          <li>Developed and launched a scalable salon-products e-commerce platform, <strong><a href="https://kuexa.com/">Kuexa (kuexa.com)</a></strong>, featuring advanced product categorization, dynamic filtering, and seamless booking workflows.</li>
+          <li>Reduced page load time by <strong>35%</strong> and improved Core Web Vitals through targeted frontend performance optimization and lazy loading.</li>
+          <li>Led frontend development for a dynamic product catalogue, improving user engagement and driving measurable growth in sales conversion rates.</li>
+          <li>Integrated RESTful APIs and managed application state efficiently using Redux Toolkit, collaborating with backend teams for smooth data flow.</li>
+          <li>Implemented mobile-first responsive design ensuring a consistent experience across mobile, tablet, and desktop.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-head">
+          <div class="job-role">React.js Developer, <span class="job-sub"><a href="https://connectionmedia.com">Connection Media</a></span>, India</div>
+          <div class="job-date">Feb 2023 - Mar 2024</div>
+        </div>
+        <ul>
+          <li>Designed and launched <strong><a href="https://horecahire.com">Horeca Hire (horecahire.com)</a></strong>, a dual-interface media-industry job platform built with React.js (recruiter portal) and Next.js (seeker portal), enabling job posting and real-time application tracking for <strong>1,000+ active users</strong>.</li>
+          <li>Architected a separate React.js recruiter dashboard for posting jobs, managing applications, and shortlisting candidates with real-time status updates.</li>
+          <li>Built a Next.js seeker portal with <strong>server-side rendering (SSR)</strong> for fast job discovery, SEO-optimized listing pages, and a seamless application workflow.</li>
+          <li>Increased subscription conversion rate by <strong>22%</strong> by integrating Razorpay, Stripe, and PayPal payment gateways for premium recruiter plans.</li>
+          <li>Reduced UI bug reports by <strong>40%</strong> with a shared reusable component library and WCAG 2.1 accessibility across both portals.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- PROJECTS -->
+    <div class="section">
+      <div class="sec-title">Projects</div>
+      <div class="proj">
+        <div class="proj-head">NECC TMS CRM, SG Green Logistics <span class="lk">(<a href="https://tms.sggreen.in">tms.sggreen.in</a>)</span></div>
+        <ul><li>Built a comprehensive CRM module integrated with the Transport Management System to streamline consignment tracking and client communication, improving team productivity by 30% and cutting initial load time by 40% via code splitting.</li></ul>
+      </div>
+      <div class="proj">
+        <div class="proj-head">SG Green HRMS <span class="lk">(<a href="https://hrms.sggreen.in">hrms.sggreen.in</a>)</span></div>
+        <ul><li>Developed an end-to-end HRMS covering attendance tracking, punch-in/out, payroll processing, pay-slip generation, and onboarding, reducing HR admin processing time by 35% through automation.</li></ul>
+      </div>
+      <div class="proj">
+        <div class="proj-head">Kuexa, Salon E-Commerce - Mayank Software Solutions <span class="lk">(<a href="https://kuexa.com/">kuexa.com</a>)</span></div>
+        <ul><li>Scalable salon-products e-commerce platform with advanced categorization, dynamic filtering, and booking workflows; performance tuning cut page load time by 35%.</li></ul>
+      </div>
+      <div class="proj">
+        <div class="proj-head">Horeca Hire, Media Job Platform - Connection Media <span class="lk">(<a href="https://horecahire.com">horecahire.com</a>)</span></div>
+        <ul><li>Dual-interface recruiter (React.js) and seeker (Next.js SSR) job platform for 1,000+ active users; integrated Razorpay, Stripe, and PayPal, lifting subscription conversion by 22%.</li></ul>
+      </div>
+      <div class="proj">
+        <div class="proj-head">Aadhyavi.tech, Full-Stack E-Commerce <span class="lk">(<a href="https://aadhyavi.tech">aadhyavi.tech</a>)</span></div>
+        <ul><li>Frontend for a handmade-crochet e-commerce platform on Next.js 14 App Router with sub-2s page loads, high Lighthouse SEO, dynamic filtering, full-text search, and Cloudinary CDN (-20% bounce rate).</li></ul>
+      </div>
+      <div class="proj">
+        <div class="proj-head">EVVolt, EV Marketplace Platform <span class="lk">(<a href="https://evvolt.in">evvolt.in</a>)</span></div>
+        <ul><li>React.js frontend for an electric-vehicle marketplace with responsive design, dynamic listings, and advanced category filtering, backed by real-time REST APIs.</li></ul>
+      </div>
+      <div class="proj">
+        <div class="proj-head">Quiz App and Movie Finder <span class="lk">(<a href="https://github.com/adarshraj2720/">github.com/adarshraj2720</a>)</span></div>
+        <ul><li>Quiz SPA with real-time scoring, timer logic, and Context API state management; Movie Finder consuming public REST APIs with debounced search and caching (-60% redundant requests).</li></ul>
+      </div>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="section">
+      <div class="sec-title">Technical Skills</div>
+      <div class="skills">
+        <div><b>Languages:</b> JavaScript (ES6+), TypeScript, HTML5, CSS3</div>
+        <div><b>Frontend:</b> React.js, Redux Toolkit, Context API, Next.js, React Router, React Hooks</div>
+        <div><b>UI Frameworks:</b> Tailwind CSS, Material-UI (MUI), Bootstrap, Styled Components</div>
+        <div><b>Backend &amp; APIs:</b> Node.js, Express.js, MongoDB, REST APIs, Axios, Fetch API</div>
+        <div><b>Performance:</b> Code Splitting, Lazy Loading, Memoization (useMemo, useCallback), Core Web Vitals Optimization</div>
+        <div><b>Testing &amp; QA:</b> Jest, React Testing Library, Postman, API Testing, Cross-Browser Testing</div>
+        <div><b>DevOps &amp; Tools:</b> Git, GitHub, CI/CD (GitHub Actions), Netlify, Vercel, VS Code</div>
+        <div><b>Accessibility:</b> WCAG 2.1 Standards, Semantic HTML, ARIA Attributes</div>
+        <div><b>Methodologies:</b> Agile / Scrum, Sprint Planning, Component-Driven Development, Code Review</div>
+      </div>
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="section">
+      <div class="sec-title">Education</div>
+      <div class="edu-row">
+        <span class="edu-role">Bachelor of Computer Applications (BCA), Bihar University, Bihar</span>
+        <span class="job-date">2019 - 2023</span>
+      </div>
+    </div>
+
+    <!-- CERTIFICATIONS -->
+    <div class="section">
+      <div class="sec-title">Certifications</div>
+      <div class="edu-row">
+        <span class="edu-role">Full Stack Web Development, AltCampus, Dharamshala</span>
+        <span class="job-date">2022</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

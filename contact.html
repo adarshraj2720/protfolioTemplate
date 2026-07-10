@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Adarsh Raj</title>
+  <meta name="description" content="Get in touch with Adarsh Raj — React.js Developer. Email, phone, LinkedIn and GitHub." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: {
+      fontFamily: { sans: ['Inter','sans-serif'], display: ['Sora','sans-serif'], mono: ['JetBrains Mono','monospace'] },
+      colors: { accent: '#7c5cff', accent2: '#2dd4bf', accent3: '#ff5c8a' },
+    }}};
+  </script>
+  <link rel="stylesheet" href="assets/custom.css" />
+  <script defer src="assets/main.js"></script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚛️</text></svg>" />
+</head>
+<body id="top" class="font-sans">
+  <div class="bg-gradient"></div>
+  <div class="bg-grid"></div>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <div id="site-header"></div>
+
+  <main class="pt-32 min-h-screen">
+    <section class="max-w-6xl mx-auto px-5 sm:px-8 pb-8">
+      <span class="reveal font-mono text-xs tracking-wider block mb-3" style="color:var(--accent-2)">01 — Contact</span>
+      <h1 class="reveal font-display font-extrabold text-4xl sm:text-6xl tracking-tight leading-[1.05] mb-6">
+        Let's build something<br /><span class="grad-text">great</span> together.
+      </h1>
+      <p class="reveal text-slate-400 max-w-2xl text-lg">I'm open to frontend / React roles and freelance collaborations. Drop a message — I usually reply within a day.</p>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-5 sm:px-8 py-14 grid lg:grid-cols-[1fr_1.1fr] gap-10">
+      <!-- contact cards -->
+      <div class="reveal space-y-4">
+        <a href="mailto:adarshraj2720@gmail.com" class="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[.03] p-5 hover:-translate-y-1 hover:border-violet-500 transition">
+          <span class="grid place-items-center w-12 h-12 rounded-xl grad-bg text-white text-xl">✉️</span>
+          <div><p class="text-xs text-slate-500">Email</p><p class="font-medium">adarshraj2720@gmail.com</p></div>
+        </a>
+        <a href="tel:+918674837292" class="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[.03] p-5 hover:-translate-y-1 hover:border-violet-500 transition">
+          <span class="grid place-items-center w-12 h-12 rounded-xl grad-bg text-white text-xl">📞</span>
+          <div><p class="text-xs text-slate-500">Phone</p><p class="font-medium">+91-8674837292</p></div>
+        </a>
+        <a href="https://www.linkedin.com/in/adarshraj2720" target="_blank" rel="noopener" class="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[.03] p-5 hover:-translate-y-1 hover:border-violet-500 transition">
+          <span class="grid place-items-center w-12 h-12 rounded-xl grad-bg text-white text-xl font-bold">in</span>
+          <div><p class="text-xs text-slate-500">LinkedIn</p><p class="font-medium">linkedin.com/in/adarshraj2720</p></div>
+        </a>
+        <a href="https://github.com/adarshraj2720/" target="_blank" rel="noopener" class="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[.03] p-5 hover:-translate-y-1 hover:border-violet-500 transition">
+          <span class="grid place-items-center w-12 h-12 rounded-xl grad-bg text-white text-xl">🐙</span>
+          <div><p class="text-xs text-slate-500">GitHub</p><p class="font-medium">github.com/adarshraj2720</p></div>
+        </a>
+      </div>
+
+      <!-- form (mailto) -->
+      <div class="reveal rounded-2xl border border-white/10 bg-white/[.03] p-7 sm:p-9">
+        <h2 class="font-display text-2xl mb-6">Send a message</h2>
+        <form id="contactForm" class="space-y-5">
+          <div>
+            <label class="block text-sm text-slate-400 mb-1.5">Name</label>
+            <input name="name" required type="text" class="w-full rounded-xl bg-white/[.04] border border-white/10 px-4 py-3 text-sm outline-none focus:border-violet-500 transition" placeholder="Your name" />
+          </div>
+          <div>
+            <label class="block text-sm text-slate-400 mb-1.5">Email</label>
+            <input name="email" required type="email" class="w-full rounded-xl bg-white/[.04] border border-white/10 px-4 py-3 text-sm outline-none focus:border-violet-500 transition" placeholder="you@email.com" />
+          </div>
+          <div>
+            <label class="block text-sm text-slate-400 mb-1.5">Message</label>
+            <textarea name="message" required rows="5" class="w-full rounded-xl bg-white/[.04] border border-white/10 px-4 py-3 text-sm outline-none focus:border-violet-500 transition resize-none" placeholder="Tell me about your project…"></textarea>
+          </div>
+          <button type="submit" class="w-full py-3.5 rounded-full grad-bg text-white font-semibold hover:-translate-y-0.5 transition shadow-lg shadow-violet-500/30">Send Message →</button>
+          <p class="text-xs text-slate-500 text-center">This opens your email app pre-filled — no data leaves your device.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const form = document.getElementById("contactForm");
+      if (!form) return;
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const f = new FormData(form);
+        const subject = encodeURIComponent(`Portfolio enquiry from ${f.get("name")}`);
+        const body = encodeURIComponent(`Name: ${f.get("name")}\nEmail: ${f.get("email")}\n\n${f.get("message")}`);
+        window.location.href = `mailto:adarshraj2720@gmail.com?subject=${subject}&body=${body}`;
+      });
+    });
+  </script>
+</body>
+</html>
